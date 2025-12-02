@@ -37,6 +37,14 @@
     margin-top: 0.5rem;
   }
 
+  .subTitle3 {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #f97400;
+    margin-top: 0.5rem;
+  }
+
   /* מיכל הכפתורים / דרכי יצירת קשר */
   .homeContainer {
     display: flex;
@@ -73,6 +81,12 @@
     font-size: 2rem;
     margin-bottom: 0.5rem;
     color: #008cba;
+  }
+
+  .contactIcon2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #f97400;
   }
   
   .contactText {

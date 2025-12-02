@@ -15,7 +15,7 @@ function Home() {
           ד״ר יצחק סוויד<br />
           <span className={styles.subTitle}>רופא מומחה לעיניים<br /><br /></span>
           <span className={styles.subTitle2}>לקביעת תורים:</span>
-        </h2>      
+        </h2>
       </div>
 
       <div className={styles.homeContainer}>
@@ -53,6 +53,16 @@ function Home() {
         >
           <FaMapMarkerAlt className={styles.contactIcon} />
           <div className={styles.contactText}>בית וגן 92, ירושלים</div>
+        </a>
+      </div>
+      <span className={styles.subTitle3}>לקביעת תורים דרך מאוחדת:</span>
+      <div className={styles.homeContainer}>
+        <a
+          href="tel:*3833"
+          className={styles.contactCard}
+        >
+          <FaPhone className={styles.contactIcon2} />
+          <div className={styles.contactText}>התקשר</div>
         </a>
       </div>
     </section>
